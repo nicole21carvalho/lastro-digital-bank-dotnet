@@ -55,7 +55,7 @@ jobs:
 
       # Analisa o codigo-fonte direto (sem compilar): o codigo que os geradores do compilador
       # escrevem em obj/ (Regex, OpenAPI) nao e nosso e so geraria alerta que ninguem vai corrigir.
-      - uses: github/codeql-action/init@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee # v4.39.0
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           languages: csharp
           build-mode: none
